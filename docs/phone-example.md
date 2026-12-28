@@ -7,7 +7,12 @@ Pew's 2025 survey reports smartphone ownership among US adults:
 | Below $30,000 | 82% |
 | $100,000 or more | 97% |
 
-[Primary source and survey methods](https://www.pewresearch.org/internet/fact-sheet/mobile/).
+These are the two outer columns of the smartphone row in the household
+income table of Pew’s [Mobile Fact Sheet](https://www.pewresearch.org/internet/fact-sheet/mobile/).
+The page updates with each survey. This example uses the
+[2025 National Public Opinion Reference Survey](https://www.pewresearch.org/2025-national-public-opinion-reference-survey-npors-dataset/),
+fielded Feb. 5–June 18, 2025. The four published rates in ascending
+income order were 82%, 89%, 96% and 97%.
 
 Using those rounded percentages, ownership alone has binary overlap
 `min(.82,.97) + min(.18,.03) = .85`.
